@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Multiplayer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&family=Stardos+Stencil:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+<div id="bg" class="bgl" aria-hidden="true"></div><div id="bg2" class="bgl" aria-hidden="true"></div>
+
+<aside id="side" aria-label="Game modes">
+<header class="sh"><img id="logo" alt="Call of Duty: Modern Warfare II" hidden><h1>Game modes</h1></header>
+<div class="hazard" aria-hidden="true"></div>
+<nav id="nav"></nav>
+</aside>
+
+<nav class="tabs" aria-label="Main sections"><ul><li aria-current="page">Play</li><li>Weapons</li><li>Operators</li><li>Battle Pass</li><li>Store</li></ul></nav>
+<div class="status" role="region" aria-label="Account and system">
+<button class="ib" data-label="Menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="4" height="4"/><rect x="10" y="4" width="4" height="4"/><rect x="16" y="4" width="4" height="4"/><rect x="4" y="10" width="4" height="4"/><rect x="10" y="10" width="4" height="4"/><rect x="16" y="10" width="4" height="4"/><rect x="4" y="16" width="4" height="4"/><rect x="10" y="16" width="4" height="4"/><rect x="16" y="16" width="4" height="4"/></svg></button>
+<button class="ib" data-label="Audio" aria-label="Audio"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg></button>
+<button class="ib" data-label="Notifications" aria-label="Notifications"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></button>
+<button class="ib" id="gear" data-label="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></button>
+<span class="rank" role="img" aria-label="Rank 31">31</span>
+<span class="chip" role="img" aria-label="10 friends online"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg><b>10</b></span>
+</div>
+
+<section class="card" aria-live="polite">
+<div class="pic" id="pic" role="img" aria-label=""></div>
+<div class="tag" id="tag"></div><h2 id="t"></h2><p id="d"></p>
+<dl class="facts" id="facts"></dl>
+<div class="act"><button class="btn" id="go">Select this mode</button><span class="credit" id="artnote"></span></div>
+</section>
+<div class="util"><button id="back">Back</button><button id="optBtn">Options</button></div>
+<div class="hints" role="region" aria-label="Controls"><span><b>↑</b><b>↓</b>Move</span><span><b>Page Up</b><b>Page Down</b>Next group</span><span><b>Enter</b>Select</span></div>
+
+
+</div></div>
+<script src="data/modes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
